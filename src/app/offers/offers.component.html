@@ -1,0 +1,60 @@
+<body>
+  <!-- Navigation -->
+  <div class="navbar">
+    <div class="nav-left">
+      <a routerLink="/menu">Menu</a>
+      <a routerLink="/offers">Offer</a>
+      <a routerLink="/contact">Contact</a>
+      <a routerLink="/help">Help</a>
+      <a routerLink="/about">About</a>
+    </div>
+    <div class="nav-right">
+      <input
+        type="text"
+        id="searchInput"
+        [(ngModel)]="searchTerm"
+        (input)="filterOffers()"
+        placeholder="Search food..."
+      >
+      <a routerLink="/cart">Cart</a>
+      <a routerLink="/profile">Profile</a>
+      <a routerLink="/login" id="loginLink">Login</a>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header>
+    <h1>Canteen Offers</h1>
+  </header>
+
+  <!-- Offers Section -->
+  <section class="offer-section">
+    <h2>🔥 Today's Special Offers</h2>
+    <div class="offers">
+      <div *ngFor="let offer of filteredOffers" class="offer-card">
+        <span class="offer-badge">{{ offer.badge }}</span>
+        <img [src]="offer.image" [alt]="offer.name">
+        <h3>{{ offer.name }}</h3>
+        <p>{{ offer.description }}</p>
+        <div class="price">
+          ₹{{ offer.price.toFixed(2) }}
+          <span *ngIf="offer.originalPrice" class="original-price">₹{{ offer.originalPrice.toFixed(2) }}</span>
+        </div>
+        <div class="quantity-section">
+          <input
+            type="number"
+            [(ngModel)]="offer.quantity"
+            min="1"
+            class="quantity"
+            style="width: 50px; text-align: center;"
+          >
+          <button class="add-to-cart" (click)="addToCart(offer)">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2023 Foodie Delight. All rights reserved.</p>
+  </footer>
+</body>

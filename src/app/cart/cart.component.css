@@ -1,0 +1,135 @@
+body {
+    font-family: Arial, sans-serif;
+    color: white;
+    background: url('/cart.jpg') no-repeat center center fixed;
+    background-size: cover;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+  }
+  
+  .cart {
+    background-color: rgba(255, 255, 255, 0.8);
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    width: 300px;
+    margin: 50px auto;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  }
+  
+  .cart h2 {
+    margin-top: 0;
+    color: #333;
+  }
+  
+  .cart p {
+    margin-top: 0;
+    color: #333;
+  }
+  
+  #cart-items {
+    list-style: none;
+    padding: 0;
+  }
+  
+  #cart-items li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    color: #333;
+  }
+  
+  .remove-item {
+    background-color: #ff6347;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  .remove-item:hover {
+    background-color: #e5533d;
+  }
+  
+  #checkout {
+    background-color: #32cd32;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+    margin-top: 20px;
+  }
+  
+  #checkout:hover {
+    background-color: #28a428;
+  }
+  
+  #previous {
+    background-color: #4682b4;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+    margin-top: 10px;
+  }
+  
+  #previous:hover {
+    background-color: #3a6f9a;
+  }
+  
+  /* Fixed navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #333;
+  padding: 10px 20px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  flex-wrap: wrap; /* for responsiveness */
+}
+
+.nav-left, .nav-right {
+  display: flex;
+  align-items: center;
+}
+
+.nav-left a, .nav-right a {
+  color: #fff;
+  text-decoration: none;
+  margin: 0 10px;
+  font-size: 18px;
+  transition: background-color 0.3s;
+}
+
+.nav-left a:hover, .nav-right a:hover {
+  background-color: #575757;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+.nav-right input[type="text"] {
+  padding: 8px;
+  margin-left: 10px;
+  border-radius: 5px;
+  border: none;
+}
+
+  footer {
+    text-align: center;
+    padding: 2px 0;
+    background-color: #333;
+    color: white;
+    position: absolute;
+    width: 50%;
+    bottom: 0;
+    font-size: 12px;
+  }

@@ -1,0 +1,65 @@
+<!-- Navbar -->
+<div class="navbar">
+    <div class="nav-left">
+      <a routerLink="/home">Home</a>
+      <a routerLink="/menu">Menu</a>
+      <a routerLink="/contact">Contact</a>
+      <a routerLink="/help">Help</a>
+      <a routerLink="/about">About</a>
+    </div>
+    <div class="nav-right">
+      <a routerLink="/cart">Cart</a>
+      <a routerLink="/profile">Profile</a>
+      <a routerLink="/login" id="loginLink">Login</a>
+    </div>
+  </div>
+  
+  <!-- Profile Page -->
+  <div class="profile-container">
+    <div class="profile-header">
+      <img [src]="user.profileImage" alt="User Profile Picture">
+      <h2>{{ user.fullName }}</h2>
+      <p>Welcome to your profile page</p>
+    </div>
+    <div class="profile-details">
+      <div>
+        <label for="fullName">Full Name:</label>
+        <p id="fullName">{{ user.fullName }}</p>
+      </div>
+      <div>
+        <label for="email">Email:</label>
+        <p id="email">{{ user.email }}</p>
+      </div>
+      <div>
+        <label for="phone">Phone Number:</label>
+        <p id="phone">{{ user.phone }}</p>
+      </div>
+      <div>
+        <label for="joined">Joined On:</label>
+        <p id="joined">{{ user.joined }}</p>
+      </div>
+    </div>
+    <a routerLink="/edit-profile" class="btn-edit">Edit Profile</a>
+  
+    <!-- Purchase History -->
+    <div class="history-container">
+      <h3>Purchase History</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Items</th>
+            <th>Total Amount</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr *ngFor="let history of purchaseHistory">
+            <td>{{ history.date }}</td>
+            <td>{{ history.items }}</td>
+            <td>{{ history.amount }}</td>
+          </tr>
+        </tbody>
+      </table>
+      <button class="btn-download-all" (click)="downloadAllBills()">Download All Bills as PDF</button>
+    </div>
+  </div>
