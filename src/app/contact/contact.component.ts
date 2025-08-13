@@ -19,12 +19,15 @@ export class ContactComponent {
 
   onSubmit(form: NgForm): void {
     if (form.valid) {
+      const customerId = localStorage.getItem('customerId'); // Retrieve customerId from localStorage
+  
       const formData = {
         name: this.contact.name,
         email: this.contact.email,
-        message: this.contact.message
+        message: this.contact.message,
+        customerId: customerId || null, // Include customerId if available
       };
-
+  
       this.http.post('http://localhost:5000/api/contact', formData).subscribe({
         next: (response: any) => {
           alert(`Thank you, ${this.contact.name}! ${response.message}`);
@@ -33,7 +36,7 @@ export class ContactComponent {
         },
         error: (error) => {
           alert(error.error.message || 'An error occurred while sending the message');
-        }
+        },
       });
     } else {
       alert('Please fill out all required fields');

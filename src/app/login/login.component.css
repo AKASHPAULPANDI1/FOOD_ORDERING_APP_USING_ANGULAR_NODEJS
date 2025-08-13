@@ -1,115 +1,135 @@
-
 * {
-    box-sizing: border-box;
-  }
-  
-  body {
-    margin: 0;
-    padding: 0;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background: url('/login3.jpg') no-repeat center center fixed;
-    background-size: cover;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    height: 100vh;
-  }
-  
-  .wrapper {
-    background: rgba(255, 255, 255, 0.1);
-    border-radius: 15px;
-    padding: 40px 30px;
-    width: 100%;
-    max-width: 400px;
-    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.37);
-    backdrop-filter: blur(10px);
-    -webkit-backdrop-filter: blur(10px);
-    border: 1px solid rgba(255, 255, 255, 0.18);
-  }
-  
-  .wrapper h1 {
-    text-align: center;
-    color: white;
-    margin-bottom: 25px;
-  }
-  
-  .input-box {
-    margin-bottom: 20px;
-  }
-  
-  .input-box input[type='text'],
-  .input-box input[type='password'] {
-    width: 100%;
-    padding: 12px;
-    border: none;
-    border-radius: 30px;
-    outline: none;
-    background: rgba(255, 255, 255, 0.2);
-    color: white;
-    font-size: 14px;
-  }
-  
-  .input-box input::placeholder {
-    color: #ddd;
-  }
-  
-  .remember-forget {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    font-size: 14px;
-    color: white;
-    margin-bottom: 15px;
-  }
-  
-  .remember-forget label input {
-    margin-right: 6px;
-    transform: scale(1.1);
-  }
-  
-  .remember-forget a {
-    color: white;
-    text-decoration: none;
-  }
-  
-  .remember-forget a:hover {
-    text-decoration: underline;
-    color: #ddd;
-  }
-  
-  .btn {
-    width: 100%;
-    padding: 12px;
-    background: #4e9af1;
-    color: white;
-    border: none;
-    border-radius: 30px;
-    font-size: 16px;
-    cursor: pointer;
-    transition: 0.3s ease;
-  }
-  
-  .btn:hover {
-    background: #2f7ad0;
-  }
-  
-  .register-link {
-    text-align: center;
-    margin-top: 15px;
-  }
-  
-  .register-link p {
-    color: white;
-  }
-  
-  .register-link a {
-    color: white;
-    text-decoration: none;
-  }
-  
-  .register-link a:hover {
-    color: #ddd;
-    text-decoration: underline;
-  } 
-  
- 
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: url('/login3.jpg') no-repeat center center fixed;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.wrapper {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  padding: 40px 30px;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.37);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.wrapper h1 {
+  text-align: center;
+  color: white;
+  margin-bottom: 25px;
+}
+
+.input-box {
+  margin-bottom: 20px;
+}
+
+.input-box input[type='text'],
+.input-box input[type='password'],
+.input-box select {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 30px;
+  outline: none;
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  font-size: 14px;
+  -webkit-appearance: none; /* Remove default browser styling for select */
+  -moz-appearance: none;
+  appearance: none;
+  cursor: pointer;
+}
+
+.input-box select {
+  padding-right: 30px; /* Space for custom arrow */
+  background-image: url('data:image/svg+xml;utf8,<svg fill="white" height="24" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M7 10l5 5 5-5z"/></svg>'); /* Custom dropdown arrow */
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+}
+
+.input-box input::placeholder,
+.input-box select option {
+  color: #ddd;
+}
+
+.input-box select option {
+  background: #333; /* Dark background for dropdown options */
+  color: white;
+}
+
+.remember-forget {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+  color: white;
+  margin-bottom: 15px;
+}
+
+.remember-forget label input {
+  margin-right: 6px;
+  transform: scale(1.1);
+}
+
+.remember-forget a {
+  color: white;
+  text-decoration: none;
+}
+
+.remember-forget a:hover {
+  text-decoration: underline;
+  color: #ddd;
+}
+
+.btn {
+  width: 100%;
+  padding: 12px;
+  background: #4e9af1;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.btn:hover {
+  background: #2f7ad0;
+}
+
+.btn:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+.register-link {
+  text-align: center;
+  margin-top: 15px;
+}
+
+.register-link p {
+  color: white;
+}
+
+.register-link a {
+  color: white;
+  text-decoration: none;
+}
+
+.register-link a:hover {
+  color: #ddd;
+  text-decoration: underline;
+}

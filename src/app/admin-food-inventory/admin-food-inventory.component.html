@@ -1,0 +1,36 @@
+<header>
+  <div class="header-content">
+    <h1>Admin - Food Inventory</h1>
+    <button class="amount-btn" (click)="onAmountClick()">Amount</button>
+  </div>
+</header>
+
+<div class="search-bar">
+  <input type="text" id="searchInput" placeholder="Search food..." [(ngModel)]="searchText" (ngModelChange)="filterItems()">
+</div>
+
+<div *ngIf="isLoading" style="text-align: center; margin: 1rem;">
+  Loading inventory...
+</div>
+
+<div *ngIf="errorMessage && !isLoading" style="color: red; text-align: center; margin: 1rem;">
+  {{ errorMessage }}
+</div>
+
+<div class="food-menu" id="foodMenu" *ngIf="!isLoading && !errorMessage">
+  <ng-container *ngFor="let category of filteredCategories">
+    <h2>{{ category.name }}</h2>
+    <div class="food-item" *ngFor="let item of category.items">
+      <span>
+        {{ item.name }} 
+        <ng-container *ngIf="item.price > 0"> - ${{ item.price.toFixed(2) }}</ng-container>
+        <span class="offer-badge" *ngIf="item.offer">{{ item.offer }}</span>
+      </span>
+      <input type="number" [(ngModel)]="item.quantity" min="0">
+    </div>
+  </ng-container>
+
+  <div style="text-align: center; margin-top: 2rem;">
+    <button (click)="modifyInventory()">Modify</button>
+  </div>
+</div>

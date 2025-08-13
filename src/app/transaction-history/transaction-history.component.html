@@ -1,0 +1,50 @@
+<div class="container">
+  <!-- Stack Button at Top Right -->
+  <div class="top-bar">
+    <button class="stack-btn" (click)="goToStack()">Stack</button>
+  </div>
+
+  <h1>Transaction History</h1>
+
+  <div class="period-selector">
+    <button 
+      class="period-btn" 
+      [class.active]="selectedPeriod === 'today'" 
+      (click)="showPeriod('today')">Today</button>
+    <button 
+      class="period-btn" 
+      [class.active]="selectedPeriod === 'weekly'" 
+      (click)="showPeriod('weekly')">Weekly</button>
+    <button 
+      class="period-btn" 
+      [class.active]="selectedPeriod === 'monthly'" 
+      (click)="showPeriod('monthly')">Monthly</button>
+    <button 
+      class="period-btn" 
+      [class.active]="selectedPeriod === 'yearly'" 
+      (click)="showPeriod('yearly')">Yearly</button>
+  </div>
+
+  <h2>Detailed Transactions</h2>
+  <table class="transaction-table">
+    <thead>
+      <tr>
+        <th>Date/Time</th>
+        <th>Customer ID</th>
+        <th>Items</th>
+        <th>Amount</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let transaction of transactions">
+        <td>{{ transaction.datetime }}</td>
+        <td>{{ transaction.customerId }}</td>
+        <td>{{ transaction.items }}</td>
+        <td>{{ transaction.amount }}</td>
+      </tr>
+      <tr *ngIf="!transactions.length">
+        <td colspan="4">No transactions found for this period.</td>
+      </tr>
+    </tbody>
+  </table>
+</div>

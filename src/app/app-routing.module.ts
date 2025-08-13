@@ -13,6 +13,8 @@ import { HttpClientModule } from '@angular/common/http';
 import { AppComponent } from './app.component';
 import { BootstrapOptions } from '@angular/core';
 import { OffersComponent } from './offers/offers.component';
+import { AdminFoodInventoryComponent } from './admin-food-inventory/admin-food-inventory.component';
+import { TransactionHistoryComponent } from './transaction-history/transaction-history.component';
 import { UserProfileComponent } from './user-profile/user-profile.component';
 
 const routes: Routes = [
@@ -25,7 +27,10 @@ const routes: Routes = [
   { path: 'contact', component: ContactComponent },
   { path: 'help', component: HelpAppComponent },
   { path: 'offers', component: OffersComponent },
+  { path: 'stack', component: AdminFoodInventoryComponent },
   { path: 'profile', component: UserProfileComponent },
+  { path: 'transaction-history', component: TransactionHistoryComponent },
+  
 ];
 
 @NgModule({

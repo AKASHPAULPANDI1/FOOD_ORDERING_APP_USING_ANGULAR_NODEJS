@@ -21,7 +21,7 @@ export class OffersComponent {
   offers: Offer[] = [
     {
       badge: '20% OFF',
-      image: '/images/burger.jpg',
+      image: '/burger2.jpg',
       name: 'Cheesy Burger',
       description: 'Loaded with cheese & veggies',
       price: 80,
@@ -30,7 +30,7 @@ export class OffersComponent {
     },
     {
       badge: 'Buy 1 Get 1',
-      image: '/images/pizza.jpg',
+      image: '/pizza2.jpg',
       name: 'Mini Pizza',
       description: 'Buy 1 get 1 free – Today only!',
       price: 120,
@@ -38,7 +38,7 @@ export class OffersComponent {
     },
     {
       badge: '15% OFF',
-      image: '/images/coffee.jpg',
+      image: '/coffee2.jpg',
       name: 'Cold Coffee',
       description: 'Perfect for summer days',
       price: 42,
@@ -47,7 +47,7 @@ export class OffersComponent {
     },
     {
       badge: '30% OFF',
-      image: '/images/frenchfries.jpg',
+      image: '/frenchfries.jpg',
       name: 'Crispy Fries',
       description: 'Golden & crunchy potato fries',
       price: 35,
@@ -56,7 +56,7 @@ export class OffersComponent {
     },
     {
       badge: 'Combo',
-      image: '/images/combo.jpg',
+      image: '/combo.jpg',
       name: 'Lunch Combo',
       description: 'Rice + Curry + Drink',
       price: 99,
@@ -64,7 +64,7 @@ export class OffersComponent {
     },
     {
       badge: '10% OFF',
-      image: '/images/momos.jpg',
+      image: '/momos2.jpg',
       name: 'Steamed Momos',
       description: '6 pieces with spicy dip',
       price: 45,
@@ -73,7 +73,7 @@ export class OffersComponent {
     },
     {
       badge: 'Special',
-      image: '/images/noodles.jpg',
+      image: '/noodles2.jpg',
       name: 'Veg Noodles',
       description: 'Street-style hot & spicy noodles',
       price: 70,
@@ -81,7 +81,7 @@ export class OffersComponent {
     },
     {
       badge: 'Free Drink',
-      image: '/images/sandwich.jpg',
+      image: '/sandwich2.jpg',
       name: 'Club Sandwich',
       description: 'Comes with a free cold drink',
       price: 85,
@@ -89,7 +89,7 @@ export class OffersComponent {
     },
     {
       badge: 'Limited',
-      image: '/images/pastry.jpg',
+      image: '/pastry2.jpg',
       name: 'Chocolate Pastry',
       description: 'Rich creamy chocolate layers',
       price: 30,
@@ -97,7 +97,7 @@ export class OffersComponent {
     },
     {
       badge: 'New',
-      image: '/images/samosa.jpg',
+      image: '/samosa2.jpg',
       name: 'Spicy Samosa',
       description: 'Classic Indian snack with chutney',
       price: 20,
@@ -105,7 +105,7 @@ export class OffersComponent {
     },
     {
       badge: '25% OFF',
-      image: '/images/icecream.jpg',
+      image: '/icecream2.jpg',
       name: 'Vanilla Ice Cream',
       description: 'Chilled delight in a cup',
       price: 30,
@@ -114,7 +114,7 @@ export class OffersComponent {
     },
     {
       badge: 'Hot Item',
-      image: '/images/maggi.jpg',
+      image: '/aggi2.jpg',
       name: 'Masala Maggi',
       description: 'Instant noodles with extra flavor',
       price: 35,

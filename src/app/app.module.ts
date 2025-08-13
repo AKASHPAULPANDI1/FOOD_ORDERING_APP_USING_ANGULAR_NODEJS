@@ -12,7 +12,10 @@ import { AboutComponent } from './about/about.component';
 import { ContactComponent } from './contact/contact.component';
 import { HelpAppComponent } from './help-app/help-app.component';
 import { OffersComponent } from './offers/offers.component';
-import { UserProfileComponent } from './user-profile/user-profile.component';
+import { AdminFoodInventoryComponent } from './admin-food-inventory/admin-food-inventory.component';
+import { TransactionHistoryComponent } from './transaction-history/transaction-history.component';
+import { AuthService } from './auth.service';
+import { NavbarComponent } from './navbar/navbar.component';
 
 @NgModule({
   declarations: [
@@ -25,14 +28,16 @@ import { UserProfileComponent } from './user-profile/user-profile.component';
     ContactComponent,
     HelpAppComponent,
     OffersComponent,
-    UserProfileComponent,
+    AdminFoodInventoryComponent,
+    TransactionHistoryComponent,
+    NavbarComponent,
   ],
   imports: [
     BrowserModule,
     AppRoutingModule,
     FormsModule
   ],
-  providers: [],
+  providers: [AuthService],
   bootstrap: [AppComponent]
 })
 export class AppModule { }

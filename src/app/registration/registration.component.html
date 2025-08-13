@@ -41,6 +41,19 @@
           <input type="email" name="email" placeholder="E-mail" ngModel />
         </div>
     
+        <!-- Role Selection Dropdown -->
+        <div class="input-box">
+          <select
+            name="role"
+            ngModel
+            required
+          >
+            <option value="" disabled selected>Select Role</option>
+            <option value="user">User</option>
+            <option value="admin">Admin</option>
+          </select>
+        </div>
+    
         <div class="input-box gender">
           <label>Gender:</label><br />
           <input
